@@ -11,6 +11,18 @@
           }
         ]
       }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "^(?!fork$).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/hooks/load-shared-context.sh\" tech-context SubagentStart",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }
